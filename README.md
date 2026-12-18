@@ -66,8 +66,8 @@ Combinando essas áreas, desenvolvo uma abordagem que une **tecnologia e gestão
 
 ## 🎓 Formação Acadêmica
 
-🎓 **Engenharia de Software** – Universidade Norte do Paraná (UNOPAR)  
-📅 2023 – 2027 (em andamento)
+🎓 **Engenharia de Software** – Faculdade Descomplica  
+📅 2025 – 2029 (em andamento)
 
 🎓 **Gestão de Cooperativas** – Instituto Federal Baiano (IF Baiano)  
 📅 2021 – 2024
